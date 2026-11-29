@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T15:14:51.169716+08:00",
+  "updated_at": "2026-11-30T00:15:43.696860+08:00",
   "source": "Bitget Spot BTCUSDT 15m",
-  "last_kline_utc": "2026-11-29T07:00:00+00:00",
-  "last_kline_sgt": "2026-11-29T15:00:00+08:00",
-  "last_close": 59508.29,
+  "last_kline_utc": "2026-11-29T16:15:00+00:00",
+  "last_kline_sgt": "2026-11-30T00:15:00+08:00",
+  "last_close": 59916.55,
   "backtest_ran": false,
   "cadence": {
     "live_price": "1 second in browser",
