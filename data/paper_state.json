@@ -8,20 +8,20 @@
   "entry_signal_ts": null,
   "hold_runs": 0,
   "last_action": "WAIT",
-  "last_reason": "price_not_in_buy_zone",
-  "last_update": "2026-12-31T11:42:58.642122+00:00",
+  "last_reason": "score_too_low,one_way_down",
+  "last_update": "2026-12-31T19:00:46.611736+00:00",
   "realized_pnl": "29850.36",
   "trade_count": 3,
-  "last_price": "51100",
+  "last_price": "49146.28",
   "equity": "10000.14",
   "unrealized_pnl": "0.00",
   "signal": {
-    "source_ts_sgt": "2026-12-31T19:30:00+08:00",
-    "score": "4/6",
-    "range_ok": false,
-    "pos_in_range": "60.89%",
-    "range_width": "1.32%",
+    "source_ts_sgt": "2027-01-01T03:00:00+08:00",
+    "score": "1/6",
+    "range_ok": true,
+    "pos_in_range": "14.23%",
+    "range_width": "3.99%",
     "buy_ready": false,
-    "not_one_way_down": true
+    "not_one_way_down": false
   }
 }
